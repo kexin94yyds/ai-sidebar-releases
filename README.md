@@ -1,6 +1,6 @@
 # AI Sidebar Desktop
 
-Public downloads for the AI Sidebar desktop app.
+AI Sidebar desktop app. Mac 版暂停公开下载，即将开放付费获取。
 
 AI Sidebar keeps ChatGPT, Claude, Gemini, DeepSeek, Grok, Perplexity, and other AI services in one focused desktop workspace. It uses your existing service accounts and keeps app settings on your device.
 
@@ -21,4 +21,4 @@ For the browser extension and complete product information, visit [aibar.xin](ht
 - Product website: [aibar.xin](https://aibar.xin/)
 - Support: ymx94yyds@qq.com
 
-The desktop application source is maintained separately. This repository contains public release downloads only.
+The desktop application source is maintained separately. Mac 版暂停公开下载，即将开放付费获取。
