@@ -6,7 +6,7 @@ AI Sidebar keeps ChatGPT, Claude, Gemini, DeepSeek, Grok, Perplexity, and other 
 
 ## Download
 
-The latest signed and notarized macOS release is available from [GitHub Releases](https://github.com/kexin94yyds/ai-sidebar-releases/releases/latest).
+Mac 版暂停公开下载，即将开放付费获取。
 
 Current desktop support:
 
